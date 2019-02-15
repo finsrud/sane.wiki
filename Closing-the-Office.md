@@ -5,4 +5,4 @@
 4. Lock interior door to commons area
 5. Lock front door.
 ***
-
+> Keep paying cash.
